@@ -1,4 +1,10 @@
 <div align="center">
+  <img src="logo.png" width="180" alt="Dzbanek Client">
+  <h1>DZBANEK CLIENT</h1>
+  <p>Customize. Enhance. Play.</p>
+</div>
+
+---<div align="center">
   <img src="logo.png" width="180" alt="Dzbanek Client Logo">
 </div>
 <div align="center">
