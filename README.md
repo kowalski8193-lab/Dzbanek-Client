@@ -4,10 +4,6 @@
   <p>Customize. Enhance. Play.</p>
 </div>
 
----<div align="center">
-  <img src="logo.png" width="180" alt="Dzbanek Client Logo">
-</div>
-<div align="center">
 
 # DZBANEK CLIENT
 
